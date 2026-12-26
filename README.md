@@ -15,6 +15,10 @@ A full-funnel digital launch campaign for a hypothetical Indian passenger-car br
 - [Illustrative campaign data](data/campaign-performance.csv)
 
 ## Brand identity
+
+![Priyanshu Cars official concept logo](assets/logo.svg)
+
+![Priyanshu Cars launch campaign creative](creatives/launch-post.svg)
 **Positioning:** A modern, design-led automotive brand for ambitious urban Indian drivers.  
 **Promise:** A confident, connected and comfortable drive for everyday journeys and weekend escapes.  
 **Personality:** Progressive, dependable, bold and customer-first.
