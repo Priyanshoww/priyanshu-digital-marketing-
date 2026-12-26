@@ -7,6 +7,12 @@ Hypothetical automotive brand | India | 8-week launch campaign
 ## Project overview
 A full-funnel digital launch campaign for a hypothetical Indian passenger-car brand. Instagram and Facebook build awareness and engagement; Google Search captures active intent; YouTube supports video discovery; LinkedIn builds brand credibility. The campaign is designed to turn attention into qualified enquiries and test-drive bookings.
 
+## Live campaign dashboard
+
+Open the interactive dashboard directly: **[PRIYANSHU CARS — Marketing Performance Dashboard](index.html)**.
+
+The dashboard includes campaign KPIs, channel-wise leads, budget allocation, funnel performance and optimisation insights.
+
 ## Explore
 - [Interactive campaign dashboard](index.html)
 - [Campaign strategy and execution plan](campaign-strategy.md)
